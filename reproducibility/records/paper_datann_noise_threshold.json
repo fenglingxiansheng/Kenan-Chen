@@ -1,0 +1,214 @@
+{
+  "config": {
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "budgets": [
+      50,
+      100,
+      200
+    ],
+    "outer": 5,
+    "steps_per_outer": 600,
+    "initial_collocation": 160,
+    "added_collocation": 160,
+    "batch_size": 128,
+    "boundary_points": 200,
+    "interface_points": 200,
+    "lr": 0.001,
+    "width": 100,
+    "depth": 8
+  },
+  "device": "cuda",
+  "elapsed": 177.100243806839,
+  "runs": [
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 0.5,
+      "explore": 0.0,
+      "seed": 11,
+      "seconds": 16.09733557701111,
+      "max_error": 2.6901490688323975,
+      "mean_error": 0.24978725612163544,
+      "l2_error": 0.7352734208106995
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 1.0,
+      "explore": 0.0,
+      "seed": 11,
+      "seconds": 15.201782941818237,
+      "max_error": 5.057955741882324,
+      "mean_error": 0.4813478887081146,
+      "l2_error": 1.4368159770965576
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 2.0,
+      "explore": 0.0,
+      "seed": 11,
+      "seconds": 14.451470136642456,
+      "max_error": 8.53650951385498,
+      "mean_error": 0.913109540939331,
+      "l2_error": 2.6458263397216797
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 5.0,
+      "explore": 0.0,
+      "seed": 11,
+      "seconds": 15.978540897369385,
+      "max_error": 15.128376960754395,
+      "mean_error": 2.025299549102783,
+      "l2_error": 5.850257396697998
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 0.5,
+      "explore": 0.0,
+      "seed": 22,
+      "seconds": 14.355617761611938,
+      "max_error": 1.9984993934631348,
+      "mean_error": 0.20898014307022095,
+      "l2_error": 0.6131899952888489
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 1.0,
+      "explore": 0.0,
+      "seed": 22,
+      "seconds": 13.416991472244263,
+      "max_error": 5.899605751037598,
+      "mean_error": 0.48670560121536255,
+      "l2_error": 1.4678949117660522
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 2.0,
+      "explore": 0.0,
+      "seed": 22,
+      "seconds": 14.314993619918823,
+      "max_error": 9.367798805236816,
+      "mean_error": 0.9810526371002197,
+      "l2_error": 2.8673362731933594
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 5.0,
+      "explore": 0.0,
+      "seed": 22,
+      "seconds": 14.113516569137573,
+      "max_error": 16.769100189208984,
+      "mean_error": 2.2931604385375977,
+      "l2_error": 6.721275806427002
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 0.5,
+      "explore": 0.0,
+      "seed": 33,
+      "seconds": 13.586415529251099,
+      "max_error": 2.044448137283325,
+      "mean_error": 0.2221066802740097,
+      "l2_error": 0.6628792881965637
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 1.0,
+      "explore": 0.0,
+      "seed": 33,
+      "seconds": 15.314261198043823,
+      "max_error": 4.854089736938477,
+      "mean_error": 0.44491687417030334,
+      "l2_error": 1.3335235118865967
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 2.0,
+      "explore": 0.0,
+      "seed": 33,
+      "seconds": 14.904675006866455,
+      "max_error": 11.569328308105469,
+      "mean_error": 0.9692494869232178,
+      "l2_error": 2.945706367492676
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 5.0,
+      "explore": 0.0,
+      "seed": 33,
+      "seconds": 15.285346269607544,
+      "max_error": 16.53456687927246,
+      "mean_error": 2.2169721126556396,
+      "l2_error": 6.465342998504639
+    }
+  ],
+  "summary": [
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 0.5,
+      "explore": 0.0,
+      "runs": 3,
+      "max_error_mean": 2.2443655331929526,
+      "max_error_std": 0.3867428632180128,
+      "mean_error_mean": 0.22695802648862204,
+      "mean_error_std": 0.020831629532234285,
+      "l2_error_mean": 0.670447568098704,
+      "l2_error_std": 0.06139258784491142
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 1.0,
+      "explore": 0.0,
+      "runs": 3,
+      "max_error_mean": 5.2705504099528,
+      "max_error_std": 0.5542321748179413,
+      "mean_error_mean": 0.4709901213645935,
+      "mean_error_std": 0.022738446192924002,
+      "l2_error_mean": 1.4127448002497356,
+      "l2_error_std": 0.07034546497454101
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 2.0,
+      "explore": 0.0,
+      "runs": 3,
+      "max_error_mean": 9.824545542399088,
+      "max_error_std": 1.5671504861119856,
+      "mean_error_mean": 0.9544705549875895,
+      "mean_error_std": 0.036302599092219154,
+      "l2_error_mean": 2.8196229934692383,
+      "l2_error_std": 0.15552950061164447
+    },
+    {
+      "method": "DataNN",
+      "budget": 200,
+      "noise": 5.0,
+      "explore": 0.0,
+      "runs": 3,
+      "max_error_mean": 16.144014676411945,
+      "max_error_std": 0.8873508018067112,
+      "mean_error_mean": 2.1784773667653403,
+      "mean_error_std": 0.13801720225418107,
+      "l2_error_mean": 6.345625400543213,
+      "l2_error_std": 0.4476801257236588
+    }
+  ]
+}
