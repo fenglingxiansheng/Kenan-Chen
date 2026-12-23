@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npy
+*.npz
+*.json
+*.csv
+*.log
+runs/
+fixed35/
+paired_run/
+paired_revision/
+night_validation/
+sunflower50/
+smooth_results/
+revision_R1_3/results/
